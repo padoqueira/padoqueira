@@ -1,21 +1,8 @@
-<p align="center">
-  <img src="./padoca.svg" width="100%" alt="Padoca — a pink pixel squirrel holding a heart" />
-</p>
+Hi, I’m Padoca, owner of Squirrel Games ♡
+he/him & she/her · Brazil → Portugal · 🩷💜💙
 
-<p align="center">
-  <strong>game developer at Squirrel Games</strong><br>
-  <sub>he/him &amp; she/her &nbsp; · &nbsp; Brazil → Portugal &nbsp; · &nbsp; 🩷💜💙</sub>
-</p>
+I’m a game developer from Brazil studying computer engineering in Portugal.
 
-<p align="center">
-  I’m building <strong>Squirrel Engine</strong> in C# to learn how a game draws each frame.<br>
-  Lately, I’ve been exploring graphics programming with Vulkan and SDL3.
-</p>
+I love figuring out how a jump works, from the moment you press a key to the first frame where your character’s feet leave the ground.
 
-<p align="center">
-  <a href="https://gitlab.com/SrPadoUwU">gitlab</a>
-  &nbsp; ♡ &nbsp;
-  <a href="https://github.com/padoqueira/osu">osu! experiments</a>
-  &nbsp; ♡ &nbsp;
-  <a href="https://github.com/padoqueira/BikeRent">bike rent</a>
-</p>
+That curiosity is why I’m building Squirrel Engine from scratch in C#. Right now, I’m exploring input with SDL3 and rendering with Vulkan.
